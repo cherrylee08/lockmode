@@ -1,0 +1,185 @@
+{
+  "batch": "2026-12-01",
+  "artifact_file_count": 15,
+  "verified_targets": [
+    {
+      "file": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-01-vk-monitoring\\12月1日备用社群创建台账_来源快照.md",
+      "sha256": "cbd11560ce090285eb797bf1c942d77ea3cf80533686a085754fb027b2162087"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\附件\\2026-12-01_VK监控\\12月1日备用社群创建台账_来源快照.md",
+      "sha256": "cbd11560ce090285eb797bf1c942d77ea3cf80533686a085754fb027b2162087"
+    },
+    {
+      "file": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-01-vk-monitoring\\Bot漏斗待填.csv",
+      "sha256": "5e25fac26f3bf6586d0ab7be4f70c7683725debaacad4f33d8b3a2bb7436ff4a"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\附件\\2026-12-01_VK监控\\Bot漏斗待填.csv",
+      "sha256": "5e25fac26f3bf6586d0ab7be4f70c7683725debaacad4f33d8b3a2bb7436ff4a"
+    },
+    {
+      "file": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-01-vk-monitoring\\SHA256清单.json",
+      "sha256": "5eb1c92a72219684eb5cb1d82d17dc4eb5b311dd2bf1fe3b0dc3467bff8cda57"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\附件\\2026-12-01_VK监控\\SHA256清单.json",
+      "sha256": "5eb1c92a72219684eb5cb1d82d17dc4eb5b311dd2bf1fe3b0dc3467bff8cda57"
+    },
+    {
+      "file": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-01-vk-monitoring\\verified-data.json",
+      "sha256": "df824a1bc66b5eb29164a6457c039c4353771827e978d46934e7196d60a5c386"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\附件\\2026-12-01_VK监控\\verified-data.json",
+      "sha256": "df824a1bc66b5eb29164a6457c039c4353771827e978d46934e7196d60a5c386"
+    },
+    {
+      "file": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-01-vk-monitoring\\VK后台七天现场记录与缺口-2026-12-01.md",
+      "sha256": "b27c847258122b42aef91a827b44bf60159b5c4bb08b33e9c968716388a205be"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\附件\\2026-12-01_VK监控\\VK后台七天现场记录与缺口-2026-12-01.md",
+      "sha256": "b27c847258122b42aef91a827b44bf60159b5c4bb08b33e9c968716388a205be"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\VK后台七天现场记录与缺口-2026-12-01.md",
+      "sha256": "b27c847258122b42aef91a827b44bf60159b5c4bb08b33e9c968716388a205be"
+    },
+    {
+      "file": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-01-vk-monitoring\\VK社群七天搜索流与建群周期监控-2026-12-01.md",
+      "sha256": "2680ba812342dfe5dd107924510553faff2a68fe063e495536e41fc05d92a605"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\附件\\2026-12-01_VK监控\\VK社群七天搜索流与建群周期监控-2026-12-01.md",
+      "sha256": "2680ba812342dfe5dd107924510553faff2a68fe063e495536e41fc05d92a605"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\10-项目\\VK社群七天搜索流与建群周期监控-2026-12-01.md",
+      "sha256": "2680ba812342dfe5dd107924510553faff2a68fe063e495536e41fc05d92a605"
+    },
+    {
+      "file": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-01-vk-monitoring\\VK社群持续监控与到期检查表-2026-12-01.md",
+      "sha256": "772f56087f4a48cb59facca5003aa9b705878b6334d3759dc4846aa75b64cf9d"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\附件\\2026-12-01_VK监控\\VK社群持续监控与到期检查表-2026-12-01.md",
+      "sha256": "772f56087f4a48cb59facca5003aa9b705878b6334d3759dc4846aa75b64cf9d"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\40-辅助\\VK社群持续监控与到期检查表-2026-12-01.md",
+      "sha256": "772f56087f4a48cb59facca5003aa9b705878b6334d3759dc4846aa75b64cf9d"
+    },
+    {
+      "file": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-01-vk-monitoring\\七天主页与搜索.csv",
+      "sha256": "714e1cae291bcb86c20730b6027e574d194b97a60f3e92b78c3d8e25ab732203"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\附件\\2026-12-01_VK监控\\七天主页与搜索.csv",
+      "sha256": "714e1cae291bcb86c20730b6027e574d194b97a60f3e92b78c3d8e25ab732203"
+    },
+    {
+      "file": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-01-vk-monitoring\\干预执行补录模板.csv",
+      "sha256": "0d9fad061e2664c93765c95329ff547600ac795905c53d6126acbc14c1f07dda"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\附件\\2026-12-01_VK监控\\干预执行补录模板.csv",
+      "sha256": "0d9fad061e2664c93765c95329ff547600ac795905c53d6126acbc14c1f07dda"
+    },
+    {
+      "file": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-01-vk-monitoring\\干预观察日志.csv",
+      "sha256": "070cbc85499fce710334c95afdf466fc90bd37192de0405348d207d5ace37524"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\附件\\2026-12-01_VK监控\\干预观察日志.csv",
+      "sha256": "070cbc85499fce710334c95afdf466fc90bd37192de0405348d207d5ace37524"
+    },
+    {
+      "file": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-01-vk-monitoring\\提醒设置核验.json",
+      "sha256": "b4f06ab62a0555a3595d8d258e4c2963daa13ca85f2b7f4e2c140ba814b18fba"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\附件\\2026-12-01_VK监控\\提醒设置核验.json",
+      "sha256": "b4f06ab62a0555a3595d8d258e4c2963daa13ca85f2b7f4e2c140ba814b18fba"
+    },
+    {
+      "file": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-01-vk-monitoring\\每日监控模板.csv",
+      "sha256": "05292bd144408f7a6aeb4400408f5c57602c53f79db4d95a7796bce2babe7248"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\附件\\2026-12-01_VK监控\\每日监控模板.csv",
+      "sha256": "05292bd144408f7a6aeb4400408f5c57602c53f79db4d95a7796bce2babe7248"
+    },
+    {
+      "file": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-01-vk-monitoring\\社群创建与到期台账.csv",
+      "sha256": "c0580583735fc33a5c48cc06bba44c33bfb776a4a66b93f8628395022bf7cba1"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\附件\\2026-12-01_VK监控\\社群创建与到期台账.csv",
+      "sha256": "c0580583735fc33a5c48cc06bba44c33bfb776a4a66b93f8628395022bf7cba1"
+    },
+    {
+      "file": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-01-vk-monitoring\\访问受众汇总.csv",
+      "sha256": "20d040d64bc3e5224036e8018b60f70960986f38b22583f8ba18f0f8ceb90777"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\附件\\2026-12-01_VK监控\\访问受众汇总.csv",
+      "sha256": "20d040d64bc3e5224036e8018b60f70960986f38b22583f8ba18f0f8ceb90777"
+    },
+    {
+      "file": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-01-vk-monitoring\\账号管理列表覆盖.csv",
+      "sha256": "dde270ddd8af2d571fdd3430cc8cf28776694059fb210cdbc3223b0428fc91fa"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\附件\\2026-12-01_VK监控\\账号管理列表覆盖.csv",
+      "sha256": "dde270ddd8af2d571fdd3430cc8cf28776694059fb210cdbc3223b0428fc91fa"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\10-项目\\VK搜索获客与社群限制复盘-核心记录-2026-11-17.md",
+      "sha256": "9af7d37965e429d6830ba7ba84407624c14add15500b39b7cf0935ac5726ce4d",
+      "type": "append-only existing note"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\VK搜索获客复盘证据索引-2026-11-17.md",
+      "sha256": "23b7c7945b331aed629415b190809e44bcba7bfdcddb22f69f2ee3e895f6e52f",
+      "type": "append-only existing note"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\40-辅助\\VK八社群搜索增长滚动测试表-2026-11-23.md",
+      "sha256": "8e39daff8eea9d593e71aef7534f7960b3184b0d85b9e24b57e2a2bef9b6596b",
+      "type": "append-only existing note"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\10-项目\\VK四社群限制对照与管理账号连带风险观察-2026-11-26.md",
+      "sha256": "e41d580df914530dea6286c1a0aae529a555bdb6b456712ebf48123e2f30ff25",
+      "type": "append-only existing note"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\10-项目\\Index.md",
+      "sha256": "40844c3a07aa55b3c75b9c85c62c2a950218b88d0f6e21dffee9904291e4dc1b",
+      "type": "append-only existing note"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\30-资源\\Index.md",
+      "sha256": "86b6bcad55b0f9813c10d87aaadd25fe9c2d215300d9993118fb0c0b4359b225",
+      "type": "append-only existing note"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\40-辅助\\Index.md",
+      "sha256": "be128577c7fee6f63d9169b2b1e97aa244adb553bf00209d210a9530b77f38f4",
+      "type": "append-only existing note"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\AI账号运营 Index.md",
+      "sha256": "3c541fbbaf110accaff6396137937378cef036d81df48e21743eb237f17ebfd8",
+      "type": "append-only existing note"
+    },
+    {
+      "file": "E:\\李大谱的小脑瓜\\00-系统\\log.md",
+      "sha256": "f28b2728777335efd62f413d52762fbc9170030ac0b8d94d0b1d273a2890668c",
+      "type": "append-only existing note"
+    }
+  ],
+  "coverage": "new text/CSV/JSON and prior creation ledger snapshot; NOT newly saved screenshots/official exports",
+  "final_validation": "CSV newline normalized; known fixed IDs for11/13 filled; all artifacts verified against manifest"
+}

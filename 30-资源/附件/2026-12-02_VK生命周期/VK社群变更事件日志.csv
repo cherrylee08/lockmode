@@ -1,0 +1,5 @@
+event_id,community_key,event_type,event_date,event_at_beijing,event_at_msk,before,after,actor,evidence_level,before_file,after_file,notes
+vpndpn3-name-20261111,243041339,first_VPN_name_start,2026-11-11,,,creation name not fully captured,Техника 丨 VPN 丨 DPN,,archived UI name history,,,sets initial start date; time unknown
+vpndpn3-name-20261117,243041339,subsequent_name_version,2026-11-17,,,Техника 丨 VPN 丨 DPN,VPN DPN ВПН,,archived UI name history,,,does not reset initial start
+vpndpn7-initial-20261111,243195690,VPN_initial_name_start,2026-11-11,,,,AI 丨 VPN 丨 DPN,,user unchanged-name report + archived creation history,,,date-level start; exact timestamp unknown
+vpndpn7-bio-20261117,243195690,bio_keyword_change,2026-11-17,,,,,,user report,,,does not reset initial start; exact full before/after not obtained

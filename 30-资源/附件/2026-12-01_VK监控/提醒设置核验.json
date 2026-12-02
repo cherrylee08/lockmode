@@ -1,0 +1,9 @@
+{
+  "id": "vk-2",
+  "name": "VK搜索测试检查与备份提醒",
+  "status": "ACTIVE",
+  "rrule": "FREQ=DAILY;BYHOUR=19;BYMINUTE=0",
+  "target": "01a1e383-d678-7dd1-9525-50e46e84f26f",
+  "prompt_sha256": "82a8bc2d06dc3079441b4fd05682ca1193b48e48fc508a6b094997382d7b9867",
+  "prompt_matches": true
+}
