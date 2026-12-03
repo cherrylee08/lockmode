@@ -1,0 +1,156 @@
+{
+  "batch": "20261202T202339",
+  "verified_source_files": 27,
+  "checks": {
+    "lifecycle_rows": 30,
+    "unique_event_rows": 27,
+    "follower_targets": 4,
+    "post_targets": 4,
+    "two_reported_starts_match": true,
+    "reminder_ACTIVE_daily19": true
+  },
+  "automation": {
+    "id": "vk-2",
+    "status": "ACTIVE",
+    "rrule": "FREQ=DAILY;BYHOUR=19;BYMINUTE=0",
+    "prompt_sha256": "4840de00dc9dec2caa6c80af6b6d13fbcee219d0be829296d8e96a5402a7321c"
+  },
+  "coverage": "current notes and text/CSV/JSON snapshots; no claim of missing screenshots or official export originals",
+  "files": [
+    {
+      "vault_file": "10-项目/VK搜索获客与社群限制复盘-核心记录-2026-11-17.md",
+      "bytes": 62452,
+      "sha256": "434a9403f2d4a92f9f3d5be9bc837c9b13f073d5129874a9f974e2178b7bbad4"
+    },
+    {
+      "vault_file": "10-项目/VK社群七天搜索流与建群周期监控-2026-12-01.md",
+      "bytes": 9991,
+      "sha256": "5d7e837f310fe0cf35521445c8dc605ac252791155b4a2aba990ccda4f13e3b5"
+    },
+    {
+      "vault_file": "10-项目/VK推广社群俄罗斯地区限制复盘-2026-12-02.md",
+      "bytes": 25296,
+      "sha256": "9c387960b33203188a15bb7fd8707936b003e449dd0073702b5f3f6e5b31ca6b"
+    },
+    {
+      "vault_file": "40-辅助/VK社群VPN启动与存活周期记录规范-2026-12-02.md",
+      "bytes": 5679,
+      "sha256": "b410ad92326b95e5391e7ad6d92902bd4a804dca0263285a76adcb2bcdc15e20"
+    },
+    {
+      "vault_file": "40-辅助/VK社群持续监控与到期检查表-2026-12-01.md",
+      "bytes": 21054,
+      "sha256": "e14ac755bcb8853b5024631d7369fd310ed9f1d70f0ce92f677f2997daf23804"
+    },
+    {
+      "vault_file": "40-辅助/VK社群12月2日至5日启用与内容准备表-2026-12-02.md",
+      "bytes": 11382,
+      "sha256": "67a973f2560a0aaf2e1380ef9b7257eea3ad310382528834d31855288258c297"
+    },
+    {
+      "vault_file": "30-资源/VK搜索获客复盘证据索引-2026-11-17.md",
+      "bytes": 33802,
+      "sha256": "12f40e6a0af64d66a7a2420d86a20f6c0c95a7b78bcc9ed7672ac802977c152e"
+    },
+    {
+      "vault_file": "30-资源/附件/2026-12-02_VK生命周期/VK社群启动与限制生命周期主表.csv",
+      "bytes": 11027,
+      "sha256": "e570abde6cd19a3c4c5c5fcbd7eeb06353c850211d71079d33565bba99ff9847"
+    },
+    {
+      "vault_file": "30-资源/附件/2026-12-02_VK生命周期/VK社群变更事件日志.csv",
+      "bytes": 8592,
+      "sha256": "5a8b5b5b8aeb863ebf9020fa5dbe42c1c0586f11750c1df1abab5810ac59d330"
+    },
+    {
+      "vault_file": "30-资源/附件/2026-12-02_VK生命周期/17与10启动时间及名称确认.json",
+      "bytes": 767,
+      "sha256": "d49c2a8aa6de231aa1320aeafc8fda94496297fe2e631d4563bffc57dde7ba00"
+    },
+    {
+      "vault_file": "30-资源/附件/2026-12-02_VK实际操作/四环境500粉目标与进度.csv",
+      "bytes": 1763,
+      "sha256": "2e7c8735db9a6e7b2c5f9dcfae0e5618907b1e3c4ea62d9818c359e04f10e9b9"
+    },
+    {
+      "vault_file": "30-资源/附件/2026-12-02_VK实际操作/500粉200赞2000浏览_具体对象清单.csv",
+      "bytes": 2335,
+      "sha256": "7f9ed4ed2785da89cc9af5a58f58cc025a16972359e85a37bbfef1b1948744cb"
+    },
+    {
+      "vault_file": "30-资源/附件/2026-12-02_VK实际操作/17与10逐帖互动目标与读数.csv",
+      "bytes": 682,
+      "sha256": "6ca2047dbe64a77a643806baea6b86aea6232da22b6f740a415e986a0b0d4655"
+    },
+    {
+      "vault_file": "30-资源/附件/2026-12-02_VK启用排程/12月2日至5日启用候选表.csv",
+      "bytes": 2658,
+      "sha256": "2f0298aab2c4f826065860a02e72b7ff96631894fad2b158ad71c5acd67d36b3"
+    },
+    {
+      "vault_file": "30-资源/附件/2026-12-01_VK监控/社群创建与到期台账.csv",
+      "bytes": 6716,
+      "sha256": "c0580583735fc33a5c48cc06bba44c33bfb776a4a66b93f8628395022bf7cba1"
+    },
+    {
+      "vault_file": "30-资源/附件/2026-12-01_VK监控/七天主页与搜索.csv",
+      "bytes": 1119,
+      "sha256": "714e1cae291bcb86c20730b6027e574d194b97a60f3e92b78c3d8e25ab732203"
+    },
+    {
+      "vault_file": "30-资源/附件/2026-12-01_VK监控/访问受众汇总.csv",
+      "bytes": 4875,
+      "sha256": "20d040d64bc3e5224036e8018b60f70960986f38b22583f8ba18f0f8ceb90777"
+    },
+    {
+      "vault_file": "30-资源/附件/2026-12-02_VK地区限制/最后Bot首次进入_用户报告.json",
+      "bytes": 596,
+      "sha256": "8b6c4a295d9d38c3bfe42b3f9906e28c8c461b95bceafe91f68340c72d606ea4"
+    },
+    {
+      "vault_file": "30-资源/附件/2026-12-02_VK地区限制/末次网页操作时间_日志摘录.json",
+      "bytes": 5387,
+      "sha256": "9635bdbc76506dc3c823d3f83e064af66d19577519c8444bef316d73ef125f6d"
+    },
+    {
+      "vault_file": "30-资源/附件/2026-12-02_VK地区限制/本轮社群创建至发现受限日期差.csv",
+      "bytes": 916,
+      "sha256": "c262028ee9cf11ad2e257dbac6e54164726736e08e60005c5f419c2f55633315"
+    },
+    {
+      "vault_file": "30-资源/附件/2026-12-02_VK搜索观察/搜索结果集合对照模板.csv",
+      "bytes": 309,
+      "sha256": "ce0f79fdf77e5b924f22dd99674a116e1306f265ebec347aa038e4e83297457e"
+    },
+    {
+      "vault_file": "10-项目/Index.md",
+      "bytes": 2674,
+      "sha256": "5943cac9e548859a56dd35c04a5bdd1a7f1c42de65050e4aa97382346681a9e3"
+    },
+    {
+      "vault_file": "AI账号运营 Index.md",
+      "bytes": 13190,
+      "sha256": "1a9ea652afb66cfa1a7744612d6ec622c7bdeb0af7cfd78ed37a838bca098fef"
+    },
+    {
+      "vault_file": "每日核心沉淀 2026-12-02.md",
+      "bytes": 7772,
+      "sha256": "deeb21e0b48fe92eb41704110a3d0a7aaf7f1ac72b009ac1a1fd07f858379fc7"
+    },
+    {
+      "vault_file": "每日核心沉淀 Index.md",
+      "bytes": 6402,
+      "sha256": "de0128d3c3d97abf66856c4adc02737c35d34954e1eee40e7528339c73460931"
+    },
+    {
+      "vault_file": "00-系统/log.md",
+      "bytes": 40183,
+      "sha256": "1c3e3d608261e41f973c2f3e126610bbf23644005d7f730ef709d2987f574261"
+    },
+    {
+      "vault_file": "10-项目/VK社群运营记录总入口.md",
+      "bytes": 6664,
+      "sha256": "a227bf1ed5722123d9dff8531c9931bfbd06eb80ea2d971a59f37033e09df2fb"
+    }
+  ]
+}

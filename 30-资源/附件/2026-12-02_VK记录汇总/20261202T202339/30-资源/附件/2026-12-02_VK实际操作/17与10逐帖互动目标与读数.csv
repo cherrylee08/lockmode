@@ -1,0 +1,5 @@
+env,fixed_id,post_id,url,likes_target,views_target,likes_observed,views_observed,before_observed_at,after_observed_at,delivery_status,notes
+17,243704157,1,https://vk.ru/wall-243704157_1,200,2000,,,,,not independently verified,no likes target supplied for blank cells; not zero
+17,243704157,3,https://vk.ru/wall-243704157_3,,2000,,,,,not independently verified,no likes target supplied for blank cells; not zero
+10,243702915,2,https://vk.ru/wall-243702915_2,200,2000,,,,,not independently verified,no likes target supplied for blank cells; not zero
+10,243702915,6,https://vk.ru/wall-243702915_6,,2000,,,,,not independently verified,no likes target supplied for blank cells; not zero

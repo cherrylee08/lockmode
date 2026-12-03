@@ -1,0 +1,14 @@
+{
+  "report_recorded_beijing": "2026-12-02T14:00:30.422000+08:00",
+  "reported_relative_time": "six hours ago",
+  "estimated_entry_beijing_reference": "2026-12-02T08:00:30.422000+08:00",
+  "precision": "approximate around08:00 only; UI rounding/observation lag unknown",
+  "event_type": "first subscription / first Bot entry",
+  "evidence_level": "user-reported and clarified; not independently read from Bot platform",
+  "source_community": null,
+  "source_ref": null,
+  "visitor_region": null,
+  "exact_backend_event_timestamp": null,
+  "restriction_time": null,
+  "new_count_in_period": null
+}

@@ -1,0 +1,7 @@
+env,slug,fixed_id,created,discovered,calendar_days,vpn_name_since,days_since_vpn_name,keyword_change_date,days_since_keyword_change,caveat
+11,vpndpn3,243041339,2026-11-07,2026-12-02,25,2026-11-11,21,2026-11-17,15,"creation/name history archived; discovery endpoint user report, not exact penalty time"
+13,vpndpn7,243195690,2026-11-11,2026-12-02,21,,,2026-11-17,15,creation archived UI; bio keyword date user-reported; exact commercial launch unknown
+21,vpndpn10,243628656,2026-11-23,2026-12-02,9,,,,,creation read12/1; promotion T0 unknown
+12,vpndpn6,,,2026-12-02,,,,,,creation unknown; current fixed ID not reverified; do not use AdsPower environment creation date
+6,,243248460,,2026-12-02,,,,,,earlier11/26 restriction report;12/1 admin access does not establish continuous Russia availability
+20,dpnvpn9,,,2026-12-01,,,,,,already reported restricted12/1; creation and fixedID unverified; separate from12/2 cohort

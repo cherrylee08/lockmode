@@ -1,0 +1,183 @@
+{
+  "evidence": "local tool invocation/output record times; not platform/server timestamps",
+  "scope": "last per-environment UI call may concern a neutral reserve community, not SEO community",
+  "last_calls": [
+    {
+      "utc": "2026-12-01T16:30:22.866Z",
+      "beijing": "2026-12-02T00:30:22.866000+08:00",
+      "title": "读取创建日期明细",
+      "actions": [
+        "click",
+        "getScreenshot",
+        "getAXState"
+      ],
+      "call_id": "call_08d9eefc1a424ee9aa355dc9412f0fbd",
+      "output_record_utc": "2026-12-01T16:30:32.628Z"
+    },
+    {
+      "utc": "2026-12-01T16:30:44.113Z",
+      "beijing": "2026-12-02T00:30:44.113000+08:00",
+      "title": "提取社群历史记录",
+      "actions": [
+        "click",
+        "getScreenshot",
+        "getAXState"
+      ],
+      "call_id": "call_aa3f8e6b7a9243dd86c5b172e0b901e4",
+      "output_record_utc": "2026-12-01T16:30:53.937Z"
+    },
+    {
+      "utc": "2026-12-01T16:31:05.470Z",
+      "beijing": "2026-12-02T00:31:05.470000+08:00",
+      "title": "核验音乐社群建群日期",
+      "actions": [
+        "getScreenshot"
+      ],
+      "call_id": "call_c0ad9b144b5042ae8c10157d159bef00",
+      "output_record_utc": "2026-12-01T16:31:08.725Z"
+    }
+  ],
+  "per_environment": [
+    {
+      "utc": "2026-12-01T16:29:00.087Z",
+      "beijing": "2026-12-02T00:29:00.087000+08:00",
+      "title": "核对剩余社群清单",
+      "actions": [
+        "pressKey",
+        "getScreenshot",
+        "getAXState"
+      ],
+      "call_id": "call_7c7b31d6a564400fa6dca7e3377df9af",
+      "output_record_utc": "2026-12-01T16:29:07.087Z",
+      "env": 12
+    },
+    {
+      "utc": "2026-12-01T16:21:32.590Z",
+      "beijing": "2026-12-02T00:21:32.590000+08:00",
+      "title": "读取电影社群日期与烹饪社群名单",
+      "actions": [
+        "pressKey",
+        "getScreenshot",
+        "getAXState"
+      ],
+      "call_id": "call_d0a9b574895940a8aa1f8153aefc9e57",
+      "output_record_utc": "2026-12-01T16:21:36.448Z",
+      "env": 13
+    },
+    {
+      "utc": "2026-12-01T16:29:00.087Z",
+      "beijing": "2026-12-02T00:29:00.087000+08:00",
+      "title": "核对剩余社群清单",
+      "actions": [
+        "pressKey",
+        "getScreenshot",
+        "getAXState"
+      ],
+      "call_id": "call_7c7b31d6a564400fa6dca7e3377df9af",
+      "output_record_utc": "2026-12-01T16:29:07.087Z",
+      "env": 11
+    },
+    {
+      "utc": "2026-12-01T16:28:36.114Z",
+      "beijing": "2026-12-02T00:28:36.114000+08:00",
+      "title": "读取同口径搜索来源",
+      "actions": [
+        "click",
+        "getScreenshot",
+        "getAXState"
+      ],
+      "call_id": "call_08e1957c439346eabaebd80cc4470c5a",
+      "output_record_utc": "2026-12-01T16:28:36.863Z",
+      "env": 6
+    },
+    {
+      "utc": "2026-12-01T16:30:44.113Z",
+      "beijing": "2026-12-02T00:30:44.113000+08:00",
+      "title": "提取社群历史记录",
+      "actions": [
+        "click",
+        "getScreenshot",
+        "getAXState"
+      ],
+      "call_id": "call_aa3f8e6b7a9243dd86c5b172e0b901e4",
+      "output_record_utc": "2026-12-01T16:30:53.937Z",
+      "env": 21
+    },
+    {
+      "utc": "2026-12-01T15:36:25.652Z",
+      "beijing": "2026-12-01T23:36:25.652000+08:00",
+      "title": "确认环境二十被封社群的链接",
+      "actions": [
+        "click",
+        "getScreenshot",
+        "getAXState"
+      ],
+      "call_id": "call_af3b71e224584328a3e492ba0051045d",
+      "output_record_utc": "2026-12-01T15:36:32.139Z",
+      "env": 20
+    },
+    {
+      "utc": "2026-12-01T16:09:21.971Z",
+      "beijing": "2026-12-02T00:09:21.971000+08:00",
+      "title": "读取环境19新社群创建时间",
+      "actions": [
+        "click",
+        "getScreenshot",
+        "getAXState"
+      ],
+      "call_id": "call_940b95ee353b42f683777ffedbef4f1f",
+      "output_record_utc": "2026-12-01T16:09:28.389Z",
+      "env": 19
+    },
+    {
+      "utc": "2026-12-01T16:31:05.470Z",
+      "beijing": "2026-12-02T00:31:05.470000+08:00",
+      "title": "核验音乐社群建群日期",
+      "actions": [
+        "getScreenshot"
+      ],
+      "call_id": "call_c0ad9b144b5042ae8c10157d159bef00",
+      "output_record_utc": "2026-12-01T16:31:08.725Z",
+      "env": 18
+    },
+    {
+      "utc": "2026-12-01T16:11:45.393Z",
+      "beijing": "2026-12-02T00:11:45.393000+08:00",
+      "title": "记录建群日期与待复核社群",
+      "actions": [
+        "pressKey",
+        "getScreenshot",
+        "getAXState"
+      ],
+      "call_id": "call_edb501d31e37441685c9fe953e9d0ba7",
+      "output_record_utc": "2026-12-01T16:11:49.079Z",
+      "env": 17
+    },
+    {
+      "utc": "2026-12-01T16:15:13.112Z",
+      "beijing": "2026-12-02T00:15:13.112000+08:00",
+      "title": "核对环境18已有社群",
+      "actions": [
+        "pressKey",
+        "getScreenshot",
+        "getAXState"
+      ],
+      "call_id": "call_332b8d8ffd24493c951b073d4c37eacb",
+      "output_record_utc": "2026-12-01T16:15:22.718Z",
+      "env": 10
+    },
+    {
+      "utc": "2026-12-01T16:13:10.342Z",
+      "beijing": "2026-12-02T00:13:10.342000+08:00",
+      "title": "核对旅行备用社群",
+      "actions": [
+        "pressKey",
+        "getScreenshot",
+        "getAXState"
+      ],
+      "call_id": "call_687a0f70f5604f36857ec8ee51af58a2",
+      "output_record_utc": "2026-12-01T16:13:17.326Z",
+      "env": 9
+    }
+  ]
+}

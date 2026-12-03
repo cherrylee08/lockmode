@@ -1,0 +1,11 @@
+report_date,env,fixed_id,post_id,metric,target_quantity,url,status,quantity_semantics,observed_before,observed_after,actual_started_at,actual_completed_at,notes
+2026-12-02,11,243703273,,followers,500,https://vk.ru/dpn13,user-supplied target list; delivery unverified,per linked community assumed; added amount vs final counter unknown,,,,,env/link supplied by user; delivery unknown; env11 alias to prior fixedID context-only mapping
+2026-12-02,6,243702190,,followers,500,https://vk.ru/club243702190,user-supplied target list; delivery unverified,per linked community assumed; added amount vs final counter unknown,,,,,env/link supplied by user; delivery unknown; env11 alias to prior fixedID context-only mapping
+2026-12-02,12,243703636,,followers,500,https://vk.ru/club243703636,user-supplied target list; delivery unverified,per linked community assumed; added amount vs final counter unknown,,,,,env/link supplied by user; delivery unknown; env11 alias to prior fixedID context-only mapping
+2026-12-02,10,243702915,2,likes,200,https://vk.ru/wall-243702915_2,user-supplied target list; delivery unverified,per linked post assumed; added amount vs final counter unknown,,,,,
+2026-12-02,17,243704157,1,likes,200,https://vk.ru/wall-243704157_1,user-supplied target list; delivery unverified,per linked post assumed; added amount vs final counter unknown,,,,,
+2026-12-02,17,243704157,1,views,2000,https://vk.ru/wall-243704157_1,user-supplied target list; delivery unverified,per linked post assumed; added amount vs final counter unknown,,,,,
+2026-12-02,17,243704157,3,views,2000,https://vk.ru/wall-243704157_3,user-supplied target list; delivery unverified,per linked post assumed; added amount vs final counter unknown,,,,,
+2026-12-02,10,243702915,2,views,2000,https://vk.ru/wall-243702915_2,user-supplied target list; delivery unverified,per linked post assumed; added amount vs final counter unknown,,,,,
+2026-12-02,10,243702915,6,views,2000,https://vk.ru/wall-243702915_6,user-supplied target list; delivery unverified,per linked post assumed; added amount vs final counter unknown,,,,,
+2026-12-02,9,243702379,,followers,500,https://vk.ru/club243702379,user-supplied target list; delivery unverified,per community; added amount vs final counter unspecified,,,,,fourth target link supplied; do not confuse with243702190 or243872807
