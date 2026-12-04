@@ -1,0 +1,16 @@
+{
+  "report_date_beijing": "2026-12-04",
+  "current_reference_clock_utc": "2026-12-04T04:26:52Z",
+  "current_reported_relative": "8 hours ago",
+  "current_event_type": "latest consultation message / last activity; explicitly clarified by user",
+  "current_estimated_beijing_approx": "2026-12-04 around04:30",
+  "current_estimated_msk_approx": "2026-12-03 around23:30",
+  "previous_event_type": "first subscription / first Bot entry",
+  "previous_estimated_beijing_approx": "2026-12-02 around08:00",
+  "previous_estimated_msk_approx": "2026-12-02 around03:00",
+  "current_restriction_time": null,
+  "previous_restriction_time": null,
+  "same_daily_restriction_time": "unverified; event types differ; no comparable penalty intervals",
+  "time_precision": "rounded relative UI plus observation/reporting lag unknown; clock reference is tool read time, not exact user observation time",
+  "independently_read_backend": false
+}

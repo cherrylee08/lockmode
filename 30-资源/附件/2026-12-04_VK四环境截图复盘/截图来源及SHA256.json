@@ -1,0 +1,74 @@
+[
+  {
+    "image": 1,
+    "env": "6",
+    "type": "general",
+    "original": "C:\\Users\\lee\\AppData\\Local\\Temp\\codex-clipboard-37c089f1-06b0-472c-8114-dc347e380b96.png",
+    "workspace_copy": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-04-vk-four-stats\\screenshots\\01-env6-general.png",
+    "vault_copy": "30-资源/附件/2026-12-04_VK四环境截图复盘/截图/01-env6-general.png",
+    "sha256": "7529d6c9687dfede445d48c5a0bb7d64ea93c0aea1f50605d232d0bfd6dffb6b"
+  },
+  {
+    "image": 2,
+    "env": "6",
+    "type": "audience",
+    "original": "C:\\Users\\lee\\AppData\\Local\\Temp\\codex-clipboard-48ff5981-aef3-4122-9cd9-5b93e9a91827.png",
+    "workspace_copy": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-04-vk-four-stats\\screenshots\\02-env6-audience.png",
+    "vault_copy": "30-资源/附件/2026-12-04_VK四环境截图复盘/截图/02-env6-audience.png",
+    "sha256": "26ea5d464788fb89b7204a09ba791bfde6d8c52787c146f9e08563ba038037be"
+  },
+  {
+    "image": 3,
+    "env": "9",
+    "type": "general",
+    "original": "C:\\Users\\lee\\AppData\\Local\\Temp\\codex-clipboard-572e0376-8d09-4015-887f-893f15630461.png",
+    "workspace_copy": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-04-vk-four-stats\\screenshots\\03-env9-general.png",
+    "vault_copy": "30-资源/附件/2026-12-04_VK四环境截图复盘/截图/03-env9-general.png",
+    "sha256": "e7c2be6b8b249600bccb94a04cff16c529edb18891a33082b8b2d6fac7d12aab"
+  },
+  {
+    "image": 4,
+    "env": "9",
+    "type": "audience",
+    "original": "C:\\Users\\lee\\AppData\\Local\\Temp\\codex-clipboard-2b7a6e23-3717-4270-afae-9eb0f4bf2b75.png",
+    "workspace_copy": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-04-vk-four-stats\\screenshots\\04-env9-audience.png",
+    "vault_copy": "30-资源/附件/2026-12-04_VK四环境截图复盘/截图/04-env9-audience.png",
+    "sha256": "4995f940abbe57b691e041323f26d65ad333a13c9a7d308cf14efc37b1db6b93"
+  },
+  {
+    "image": 5,
+    "env": "11",
+    "type": "general",
+    "original": "C:\\Users\\lee\\AppData\\Local\\Temp\\codex-clipboard-5f0dfd22-5b8d-4258-bddc-42170e307dae.png",
+    "workspace_copy": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-04-vk-four-stats\\screenshots\\05-env11-general.png",
+    "vault_copy": "30-资源/附件/2026-12-04_VK四环境截图复盘/截图/05-env11-general.png",
+    "sha256": "15a8875d5b320246cc107be86d0cfec24e7c78de3a2f0eff688128c03e63f019"
+  },
+  {
+    "image": 6,
+    "env": "11",
+    "type": "audience",
+    "original": "C:\\Users\\lee\\AppData\\Local\\Temp\\codex-clipboard-b2b19774-8f85-4dac-89a6-28f847d7a956.png",
+    "workspace_copy": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-04-vk-four-stats\\screenshots\\06-env11-audience.png",
+    "vault_copy": "30-资源/附件/2026-12-04_VK四环境截图复盘/截图/06-env11-audience.png",
+    "sha256": "fb414ce97bcf65c538dfd25912f4d43b889d7bceb58d555ff7b4a0dd3f6abc5e"
+  },
+  {
+    "image": 7,
+    "env": "17",
+    "type": "general",
+    "original": "C:\\Users\\lee\\AppData\\Local\\Temp\\codex-clipboard-203b3598-ae6a-45db-8a3b-845cb456f4ad.png",
+    "workspace_copy": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-04-vk-four-stats\\screenshots\\07-env17-general.png",
+    "vault_copy": "30-资源/附件/2026-12-04_VK四环境截图复盘/截图/07-env17-general.png",
+    "sha256": "88e413ec1162699df4d7b2483319931920d12b2695425997c7bbfe8e3f99c622"
+  },
+  {
+    "image": 8,
+    "env": "17",
+    "type": "audience",
+    "original": "C:\\Users\\lee\\AppData\\Local\\Temp\\codex-clipboard-fbf9101c-c1a9-4cde-8c27-6591f50d8cb6.png",
+    "workspace_copy": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\reports\\2026-12-04-vk-four-stats\\screenshots\\08-env17-audience.png",
+    "vault_copy": "30-资源/附件/2026-12-04_VK四环境截图复盘/截图/08-env17-audience.png",
+    "sha256": "c38349013a54576b3daf7beba7b111a2cbb3ddaa77ef97b8e2ea071f3556649e"
+  }
+]
