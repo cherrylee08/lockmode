@@ -1,0 +1,46 @@
+{
+  "rows": [
+    {
+      "env": 13,
+      "fixed_id": "243704011",
+      "name": "ВПН Белых списков Обход ПРОКСИ ГЛУШИЛКИ",
+      "visits": 15,
+      "views": "2.3K",
+      "reach": 308,
+      "followers_card": 801,
+      "direct_pct": 93.3,
+      "community_pct": 6.7,
+      "search_source": "not listed",
+      "male_pct": 63.2,
+      "female_pct": 36.8,
+      "moscow_pct": 89.8,
+      "mobile_pct": 97.7,
+      "android_pct": 97.1
+    },
+    {
+      "env": 18,
+      "fixed_id": "243704301",
+      "name": "ОБХОД ВПН ПРОКСИ ГЛУШИЛКИ DPN",
+      "visits": 0,
+      "views": "2.6K",
+      "reach": 297,
+      "followers_card": 799,
+      "direct_pct": 86.7,
+      "community_pct": 13.3,
+      "search_source": "not listed",
+      "male_pct": 60.1,
+      "female_pct": 39.7,
+      "moscow_pct": 89.1,
+      "mobile_pct": 96.4,
+      "android_pct": 96.1
+    }
+  ],
+  "period": [
+    "2026-11-29",
+    "2026-12-05"
+  ],
+  "end_incomplete": true,
+  "env18_same_session_both_refreshed": "user confirmed",
+  "source_denominator": "unverified; cannot multiply Visits as confirmed counts",
+  "rename_add_latin_vpn": "planned only"
+}
