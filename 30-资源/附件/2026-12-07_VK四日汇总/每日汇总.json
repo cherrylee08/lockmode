@@ -1,0 +1,45 @@
+{
+  "data": [
+    {
+      "date": "2026-12-04",
+      "weekday": "周五",
+      "consulting_active_accounts": 6,
+      "first_seen": 4,
+      "returning": 2,
+      "code_redemptions": 1,
+      "complete_day": true
+    },
+    {
+      "date": "2026-12-05",
+      "weekday": "周六",
+      "consulting_active_accounts": 7,
+      "first_seen": 6,
+      "returning": 1,
+      "code_redemptions": 1,
+      "complete_day": true
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": "周日",
+      "consulting_active_accounts": 23,
+      "first_seen": 21,
+      "returning": 2,
+      "code_redemptions": 2,
+      "complete_day": true
+    },
+    {
+      "date": "2026-12-07",
+      "weekday": "周一",
+      "consulting_active_accounts": 84,
+      "first_seen": null,
+      "returning": null,
+      "code_redemptions": 3,
+      "complete_day": false
+    }
+  ],
+  "daily_consulting_sum": 120,
+  "redemption_sum": 7,
+  "cross_day_dedup": "not verified across four days",
+  "today_snapshot_latest_activity": "18:20 Beijing",
+  "today_redemptions_user_confirmed": true
+}
