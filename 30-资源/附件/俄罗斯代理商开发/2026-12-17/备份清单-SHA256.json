@@ -1,0 +1,205 @@
+{
+  "created": "2026-12-17",
+  "vault": "E:\\李大谱的小脑瓜",
+  "project_note": "E:\\李大谱的小脑瓜\\10-项目\\俄罗斯代理商开发与联系名单.md",
+  "resource_note": "E:\\李大谱的小脑瓜\\30-资源\\俄罗斯网络设备商家与App分销渠道调研-2026-12-17.md",
+  "originals_count": 31,
+  "screenshot_count": 29,
+  "verified_originals": [
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\russia-resellers-2026-12-17\\俄罗斯硬件与DPN-App渠道名单-2026-12-17.md",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\俄罗斯硬件与DPN-App渠道名单-2026-12-17.md",
+      "bytes": 18500,
+      "sha256": "4CD489E00237CF0D568C0EA38E366423229B18CE4B4AE6CF399396E6492A85DD"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\01-air-price-seller.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\01-air-price-seller.jpg",
+      "bytes": 249437,
+      "sha256": "BF4475F9023D14E2A4864F88CE62F69AFA56DDE79C048EF46CDA0A1C88B1296F"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\02-air-full-description.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\02-air-full-description.jpg",
+      "bytes": 199056,
+      "sha256": "CD621BB529C9D53F63A18DB63B4F3368CBD68CDB9991AB30B47E88A253F4E259"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\03-reviews-merged-52.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\03-reviews-merged-52.jpg",
+      "bytes": 238429,
+      "sha256": "B01C5FEA7C09BC0B5789BE2BA02AC125AF72C69F98BFF283FE679F51B4F21F51"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\04-air-specific-3-reviews.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\04-air-specific-3-reviews.jpg",
+      "bytes": 224928,
+      "sha256": "542C73F336CD1AEADCFB7F9B0008417BCEF07D577302E8BBA4F291965EF6872D"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\05-qa-country-routing.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\05-qa-country-routing.jpg",
+      "bytes": 227821,
+      "sha256": "3A62BF085B68D4B06469DF88FA2902CEE04BA4ECBB94FB5D4F4C548670449C59"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\06-qa-ventilation-gaming.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\06-qa-ventilation-gaming.jpg",
+      "bytes": 208108,
+      "sha256": "37CE9570DE0E19119B54B5DDA88E26B4DADB9F96A7415B5BAAFEF74D06F1A0D5"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\07-qa-air-wifi-setup.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\07-qa-air-wifi-setup.jpg",
+      "bytes": 233271,
+      "sha256": "61553ABFA18F4A80FC2AC39EB706380BD5AE2626206EC61E7CF6700E66B2C759"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\08-qa-bypass-public-answer.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\08-qa-bypass-public-answer.jpg",
+      "bytes": 220022,
+      "sha256": "39DB41864ECC576FEF1C6F41501388137913590617806B4646B177F9135CB661"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\09-qa-allowlist-limit.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\09-qa-allowlist-limit.jpg",
+      "bytes": 251092,
+      "sha256": "DE4168F7B95F4A1D8F83E3EFC15A858522760B00E82896035E4A103ECC21DEB7"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\10-qa-explicit-vpn-comparison.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\10-qa-explicit-vpn-comparison.jpg",
+      "bytes": 219062,
+      "sha256": "307D6EB3108F10B33DE0167C9A78C723A4756F88AE78460FBD298C735D75C152"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\11-gallery-protection-speed.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\11-gallery-protection-speed.jpg",
+      "bytes": 254177,
+      "sha256": "DAA1D5B9A92F5B72E0B729D689706DE5791E96E2970AD7C7F4A43FA5991D9055"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\12-gallery-mini-copy-on-air.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\12-gallery-mini-copy-on-air.jpg",
+      "bytes": 254124,
+      "sha256": "728ED808CD5C6F165F40AC8C4D119E0ED92D73B1B6F70D2B121625E588C21BA8"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\13-deeper-search-two-families.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\13-deeper-search-two-families.jpg",
+      "bytes": 329530,
+      "sha256": "943039B956AC7FAE4332C3C37BD4247ED653C0976221BC513D38D6233D9D6308"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\14-second-seller-air-preconfigured.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\14-second-seller-air-preconfigured.jpg",
+      "bytes": 242236,
+      "sha256": "ECB5067E649338171B32F11D3C9825552B274EEB131DC023425542D99DEEEC82"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\15-second-seller-vpn-tags-description.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\15-second-seller-vpn-tags-description.jpg",
+      "bytes": 238403,
+      "sha256": "0FA14D461C871BB7C5AB4230628D0C5063934DBC1FC7EC52CCD89593C68A9FF7"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\16-second-seller-reviews-current-zero.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\16-second-seller-reviews-current-zero.jpg",
+      "bytes": 189632,
+      "sha256": "771EF9BE199B4EC60B3FAC5139A44378BEF6CFD7FE7EF16402BAD6FFA9E3ADFA"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\17-deeper-search-seller-filter.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\17-deeper-search-seller-filter.jpg",
+      "bytes": 361698,
+      "sha256": "D98C550A449B34210AFF75FB15AB28B3CD28D9CA6F35E460049AF15658C54002"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\18-glinet-search-vpn-hardware.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\18-glinet-search-vpn-hardware.jpg",
+      "bytes": 378748,
+      "sha256": "91F17A83F48A44651FFCF183A121A8A84ACB3366C77C84D40BA0C76104CE95C9"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\19-beryl-vpn-title-seller-price.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\19-beryl-vpn-title-seller-price.jpg",
+      "bytes": 274333,
+      "sha256": "D1A1DFD311D70D507364A0495636E020F8600515296D7ABB202769A8630C4FC8"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\20-beryl-price-november-comparison.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\20-beryl-price-november-comparison.jpg",
+      "bytes": 243497,
+      "sha256": "8C765CAFF829D59ACBCC9D2724A536233BC79BB4A363DE89792908A492B36179"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\21-beryl-explicit-vpn-bypass-description.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\21-beryl-explicit-vpn-bypass-description.jpg",
+      "bytes": 300895,
+      "sha256": "DC3619ADB8071E4A9324125B858C01BE9A163DCCD2056B21DEAA623037173AF2"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\22-opal-vpn-seller-crossborder.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\22-opal-vpn-seller-crossborder.jpg",
+      "bytes": 266515,
+      "sha256": "9FCE41C5ED319F8098D6002AD88E24B934E8005914A440D853A2CBF56568D4BE"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\23-original-search-air-prices-and-tplink-vpn.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\23-original-search-air-prices-and-tplink-vpn.jpg",
+      "bytes": 299265,
+      "sha256": "AA10D6C8042506DF6E50EFB05623F4727E945B92E4D53F21F6F598E03836CC07"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\24-tplink-vpn-title-seller.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\24-tplink-vpn-title-seller.jpg",
+      "bytes": 207413,
+      "sha256": "7CC85DA51391A03E7F2343E2490F195427F12C7DC1B79AC4612A85FA7ACCA4ED"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\25-cryptoro-store-categories.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\25-cryptoro-store-categories.jpg",
+      "bytes": 244990,
+      "sha256": "AA9F3F343BEE5A9A898D6E610855FE81F3B4AEC1544286967E9BEEB16D8F8B03"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\26-cryptoro-yubikey-and-categories.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\26-cryptoro-yubikey-and-categories.jpg",
+      "bytes": 297804,
+      "sha256": "788074F82BCA8EC98EE19F6144ECC2E43C4FEFEFEA62B24C10D6FA40D21801AB"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\27-cryptoro-ledger-yubikey-products.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\27-cryptoro-ledger-yubikey-products.jpg",
+      "bytes": 376946,
+      "sha256": "3DF81A5008E490AE1C120834790DCD8BF9DB7013E0968307517EBFF6BCF681EE"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\28-deeper-store-four-products.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\28-deeper-store-four-products.jpg",
+      "bytes": 245628,
+      "sha256": "4BF0421F071AFC61D74F7EEAA1375A40914158074D4789753FF8A53A16552AA0"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\30-deeper-description-vpn-tags-recheck.jpg",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\30-deeper-description-vpn-tags-recheck.jpg",
+      "bytes": 240160,
+      "sha256": "9FD4DD69AA4DB4D6A529C62FC7DDC24A9452939039DC868ED7E10370CBE91393"
+    },
+    {
+      "source": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\ozon-2026-12-09\\Ozon-DPN-调查报告-2026-12-09.md",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-17\\Ozon-2026-12-09\\Ozon-DPN-调查报告-2026-12-09.md",
+      "bytes": 19469,
+      "sha256": "ABA09286820FB58D56AE85771971BF9B8B859D30283F91C9000858F1E1BB3845"
+    }
+  ],
+  "maintained_files": [
+    "10-项目\\Index.md",
+    "30-资源\\Index.md",
+    "知识库总索引.md",
+    "00-系统\\index.md",
+    "10-项目\\Deeper Network品牌内容与DPN增长项目.md",
+    "每日核心沉淀 2026-12-17.md",
+    "00-系统\\log.md"
+  ]
+}

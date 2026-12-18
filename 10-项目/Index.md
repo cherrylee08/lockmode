@@ -3,7 +3,7 @@ title: 项目 Index
 type: system
 status: active
 created: 2026-08-13
-updated: 2026-11-17
+updated: 2026-12-17
 ---
 
 # 项目 Index
@@ -84,3 +84,11 @@ updated: 2026-11-17
 
 
 - [[VK环境6与9启动记录-2026-12-10]]：环境 6、9 启动时刻、变更进度与待确认的固定 ID。
+
+## 2026-12-17 俄罗斯代理商与商家邮箱归档
+
+- [[10-项目/俄罗斯代理商开发与联系名单|俄罗斯代理商、店铺及邮箱总入口]]：13条硬件网站线索、3个App候选，含Ozon/Yandex卖家、官方联系来源、俄语邮件草稿；2份报告与29张截图已备份。
+
+## 俄罗斯硬件平台与实际卖家（2026-12-17）
+
+- [[30-资源/俄罗斯平台Deeper硬件在售与卖家核查-2026-12-17]]：DNS现场未命中；Yandex DPN Router当前目录为Air/Mini两款；Ozon Deeper Connect近期目录4版本；Wildberries CRYPTORO的Air/Mini购买页。售完、旧索引和卖家未核条目单列。

@@ -4,7 +4,7 @@ title: Deeper Network 品牌内容与 DPN 增长项目
 type: project
 status: active
 created: 2026-09-18
-updated: 2026-11-17
+updated: 2026-12-17
 owner: 李大谱
 confidence: confirmed
 source_refs:
@@ -119,3 +119,7 @@ deadline:
 ## 2026-12-07｜DPN 俄罗斯本地收款
 
 - [[DPN俄罗斯收款渠道对比与接入记录-2026-12-07|DPN 俄罗斯收款渠道对比与接入记录]] 汇总费率、结算、审核进度与试点方案。
+
+## 2026-12-17 俄罗斯代理商与商家邮箱归档
+
+- [[10-项目/俄罗斯代理商开发与联系名单|俄罗斯代理商、店铺及邮箱总入口]]：13条硬件网站线索、3个App候选，含Ozon/Yandex卖家、官方联系来源、俄语邮件草稿；2份报告与29张截图已备份。
