@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-18",
+  "status": "verified",
+  "formal_note": "E:\\李大谱的小脑瓜\\30-资源\\俄罗斯硬件新渠道候选-去重排除既有卖家-2026-12-18.md",
+  "first_batch_count": 5,
+  "reserve_count": 4,
+  "unique_preferred_email_count": 9,
+  "disclosed_primary_taxpayer_ids_distinct": true,
+  "excluded_addresses_absent": true,
+  "broken_links": [],
+  "copied_files": [
+    {
+      "name": "俄罗斯硬件新渠道候选-去重排除既有卖家-2026-12-18.md",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-18\\俄罗斯硬件新渠道候选-去重排除既有卖家-2026-12-18.md",
+      "sha256": "C193FE3209203D79387BE3306BC14F74816CF269D34EEB9F474F3C6FCD75DCA3"
+    },
+    {
+      "name": "首批5家-邮箱准备.txt",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-18\\首批5家-邮箱准备.txt",
+      "sha256": "49B40CB9A1E2F4942AF8A82546B2404716A1579BC67056D1E226150BC05119FC"
+    },
+    {
+      "name": "备选4家-邮箱准备.txt",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-18\\备选4家-邮箱准备.txt",
+      "sha256": "4BAAC2E14CD680661A43229933274ACC8C95F5D71F4948D37E262E9AAE023B5C"
+    },
+    {
+      "name": "public-screening-evidence.json",
+      "vault_path": "E:\\李大谱的小脑瓜\\30-资源\\附件\\俄罗斯代理商开发\\2026-12-18\\public-screening-evidence.json",
+      "sha256": "D260667C38CD3412FC7FFB0E578A81BB61A8BB1E42B614B03AD31157A8B6CC43"
+    }
+  ],
+  "pre_edit_backup": "C:\\Users\\lee\\Documents\\ChatGPT\\DeeperNetwork\\research\\russia-resellers-2026-12-18\\pre-edit-backup-20261218-201900",
+  "send_status": "not_sent"
+}
